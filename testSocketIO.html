@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SocketIO Notify Test</title>
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+</head>
+<body>
+
+<h2>🔐 Socket.IO Notify Service Test</h2>
+
+<!-- ================= LOGIN ================= -->
+<div>
+  <label>Email:</label>
+  <input id="email" type="text" placeholder="email@example.com">
+</div>
+
+<div>
+  <label>Password:</label>
+  <input id="password" type="password" placeholder="password">
+</div>
+
+<button onclick="spawnToken()">Login → Generate Token → Connect</button>
+
+<hr>
+
+<!-- ================= BLOCK ================= -->
+<h3>🚫 Block / Unblock</h3>
+<input id="actorID" type="text" placeholder="actorID to block/unblock">
+<br><br>
+<button onclick="blockUser()">Block</button>
+<button onclick="unblockUser()">Unblock</button>
+
+<hr>
+
+<!-- ================= MARK READ ================= -->
+<h3>✅ Mark notifications as read</h3>
+<input id="notifyIDs" type="text" placeholder="_id1,_id2,_id3">
+<br><br>
+<button onclick="markAsRead()">Mark as read</button>
+
+<hr>
+
+<h3>📡 Realtime Log</h3>
+<pre id="log" style="background:#222;color:#0f0;padding:10px;min-height:250px"></pre>
+
+<script>
+let token = null;
+let socket = null;
+
+const SECRET = "e3b0c44298fc1c149afbf4X9@2$k8G#d!0fLzP7qR3tM1xS5aNc8996fb92427ae41e4649b934ca495991b7852b855DayLaChuoiTuCheThoi";
+
+function log(msg) {
+  document.getElementById("log").textContent += msg + "\n";
+}
+
+/* ---------- JWT UTILS ---------- */
+function base64url(obj) {
+  return btoa(JSON.stringify(obj))
+    .replace(/=/g,"").replace(/\+/g,"-").replace(/\//g,"_");
+}
+
+async function hmacSHA256(secret, message) {
+  const encoder = new TextEncoder();
+  const key = await crypto.subtle.importKey(
+    "raw",
+    encoder.encode(secret),
+    { name: "HMAC", hash: "SHA-256" },
+    false,
+    ["sign"]
+  );
+  const signature = await crypto.subtle.sign("HMAC", key, encoder.encode(message));
+  return btoa(String.fromCharCode(...new Uint8Array(signature)))
+    .replace(/=/g,"").replace(/\+/g,"-").replace(/\//g,"_");
+}
+
+async function signJWT(payload) {
+  const header = { alg: "HS256", typ: "JWT" };
+  const h = base64url(header);
+  const p = base64url(payload);
+  const sig = await hmacSHA256(SECRET, `${h}.${p}`);
+  return `${h}.${p}.${sig}`;
+}
+
+/* ---------- LOGIN + CONNECT ---------- */
+async function spawnToken() {
+  const email = emailInput.value.trim();
+  const password = passwordInput.value.trim();
+  if (!email || !password) return alert("Nhập email + password!");
+
+  const res = await fetch("http://localhost:3000/api/auth/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    credentials: "include",
+    body: JSON.stringify({ email, password })
+  });
+
+  const data = await res.json();
+  if (!res.ok) return log("❌ Login failed");
+
+  const now = Math.floor(Date.now() / 1000);
+  token = await signJWT({
+    id: data.user.id,
+    email: data.user.email,
+    iat: now,
+    exp: now + 86400
+  });
+
+  log("✅ JWT generated");
+  connectSocket();
+}
+
+function connectSocket() {
+  socket = io("http://localhost:6001", {
+    transports: ["websocket"],
+    auth: { token }
+  });
+
+  socket.on("connect", () => log("✅ CONNECTED: " + socket.id));
+  socket.on("disconnect", () => log("❌ DISCONNECTED"));
+
+  socket.on("connect_error", err => log("❌ CONNECT ERROR: " + err.message));
+
+  socket.on("init_notifications", data => {
+    log("📦 INIT NOTIFICATIONS:");
+    log(JSON.stringify(data, null, 2));
+  });
+
+  socket.on("notify", payload => {
+    log("📥 NOTIFY:");
+    log(JSON.stringify(payload, null, 2));
+  });
+
+  socket.on("block_success", d => log("🚫 BLOCKED: " + d.actorID));
+  socket.on("unblock_success", d => log("♻️ UNBLOCKED: " + d.actorID));
+  socket.on("mark_as_read_success", d => log("✅ MARK READ: " + d.notifyIDs.join(",")));
+}
+
+/* ---------- ACTIONS ---------- */
+function blockUser() {
+  const actorID = actorIDInput.value.trim();
+  if (!actorID) return;
+  socket.emit("block_user", { actorID });
+}
+
+function unblockUser() {
+  const actorID = actorIDInput.value.trim();
+  if (!actorID) return;
+  socket.emit("unblock_user", { actorID });
+}
+
+function markAsRead() {
+  const ids = notifyIDsInput.value
+    .split(",")
+    .map(id => id.trim())
+    .filter(Boolean);
+
+  socket.emit("mark_as_read", { notifyIDs: ids });
+}
+
+/* ---------- DOM ---------- */
+const emailInput = document.getElementById("email");
+const passwordInput = document.getElementById("password");
+const actorIDInput = document.getElementById("actorID");
+const notifyIDsInput = document.getElementById("notifyIDs");
+</script>
+
+</body>
+</html>

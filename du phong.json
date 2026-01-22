@@ -1,0 +1,847 @@
+[{
+  "_id": "e90f3219-0750-414c-97ad-8703b4bdd086",
+  "name": "Trần Thanh Lam",
+  "email": "thanhnhalovecat@gm.com",
+  "password": "tranthanhnha",
+  "avatar": "https://labelle.vn/wp-content/uploads/2025/06/Anh-Avatar-Dep-Cho-Con-Gai-8.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [
+    "Food Reviewer"
+  ],
+  "link": [
+    "abc.com"
+  ],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.633Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-11T07:37:44.628Z"
+  }
+},
+{
+  "_id": "64be09bf-c3c9-4a2a-9c18-c65fd7c951d6",
+  "name": "Sandra Sanchez",
+  "email": "sandralovekata@gm.com",
+  "password": "spainkata",
+  "avatar": "https://www.aboutdaedo.com/wp-content/uploads/2024/01/8-TOKIO-2020-by-Paco-Lozano.jpg",
+  "coverImage": "https://plus.unsplash.com/premium_photo-1673775932461-0d0e220b99ab?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [
+    "Home Chef",
+    "Foodie"
+  ],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "High-protein"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.637Z"
+  }
+},
+{
+  "_id": "e18b62fc-3250-424b-917a-c1266b3d6c6d",
+  "name": "Đoàn Văn Tài",
+  "email": "trummay@gm.com",
+  "password": "trummay",
+  "avatar": "https://img.freepik.com/premium-vector/vector-cute-cloud-illustration_581871-48.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [
+    "Street Food Hunter",
+    "Recipe Creator"
+  ],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.637Z"
+  }
+},
+{
+  "_id": "bc7439f1-4f41-4b67-8fb7-e50df5bd1576",
+  "name": "Chu Văn Minh",
+  "email": "wellsthomas@yahoo.com",
+  "password": "+3RRom*p&0",
+  "avatar": "https://www.shutterstock.com/image-vector/cool-beard-man-vector-logo-600nw-1719020434.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1514516430037-7d5fcd82d77c?auto=format&fit=crop&q=80&w=1200",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [
+    "Food Photographer"
+  ],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [
+      "Cao huyết áp"
+    ],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.637Z"
+  }
+},
+{
+  "_id": "0c8a2d4c-7a5c-479c-904c-5df19191d718",
+  "name": "Kaitlyn Collins",
+  "email": "cgordon@gmail.com",
+  "password": "T)%U9Ek*@!",
+  "avatar": "https://img.freepik.com/premium-vector/young-man-avatar-character-due-avatar-man-vector-icon-cartoon-illustration_1186924-4438.jpg?semt=ais_hybrid&w=740&q=80",
+  "coverImage": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [
+    "Healthy Living",
+    "Vegan Lifestyle"
+  ],
+  "link": [],
+  "preference": {
+    "allergy": [
+      "Sữa"
+    ],
+    "illness": [],
+    "diet": [
+      "Thuần chay"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.637Z"
+  }
+},
+{
+  "_id": "638c64cf-05ac-498b-b507-393d5cad281e",
+  "name": "Marie Rogers",
+  "email": "lbrowning@hotmail.com",
+  "password": "W5isBrsk&e",
+  "avatar": "https://images.unsplash.com/photo-1580483046931-aaba29b81601?auto=format&fit=crop&q=60&w=600",
+  "coverImage": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [
+    "Recipe Creator",
+    "Nutrition Enthusiast"
+  ],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [
+      "Mỡ máu"
+    ],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.637Z"
+  }
+},
+{
+  "_id": "6eb23865-81a0-4f61-af35-952d2468c072",
+  "name": "Jane Reedan",
+  "email": "castillocarl@george-mcgee.info",
+  "password": "@1ZLJsp(mT",
+  "avatar": "https://images.unsplash.com/photo-1604004555489-723a93d6ce74?auto=format&fit=crop&q=60&w=600",
+  "coverImage": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [
+    "Blogger",
+    "Healthy Living"
+  ],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Giảm cân"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.638Z"
+  }
+},
+{
+  "_id": "8205a4f5-75fc-4629-a808-2e9579b0bd5e",
+  "name": "Jake Reedan",
+  "email": "fharrison@hotmail.com",
+  "password": "B%9j5LEt9W",
+  "avatar": "https://plus.unsplash.com/premium_photo-1672239496290-5061cfee7ebb?auto=format&fit=crop&q=60&w=600",
+  "coverImage": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&q=80&w=1200",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [
+    "Street Food Hunter"
+  ],
+  "link": [],
+  "preference": {
+    "allergy": [
+      "Ngũ cốc chứa gluten"
+    ],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.638Z"
+  }
+},
+{
+  "_id": "c5acec7e-f179-4e9c-94fe-c4bf85cac5ff",
+  "name": "Kathleen Smith",
+  "email": "misty10@smith-garrett.com",
+  "password": "#csALYczj7",
+  "avatar": "https://images.unsplash.com/photo-1600486913747-55e5470d6f40?auto=format&fit=crop&q=60&w=600",
+  "coverImage": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [
+    "Vegan Lifestyle"
+  ],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [
+      "Gout"
+    ],
+    "diet": [
+      "Chay (có ăn trứng, sữa)"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.638Z"
+  }
+},
+{
+  "_id": "29aac163-e815-49ab-92ed-c6698224c659",
+  "name": "Lori Hernandez",
+  "email": "bennettraymond@elliott-hooper.com",
+  "password": "$n9BECw5o4",
+  "avatar": "https://plus.unsplash.com/premium_photo-1661284937039-4d00e054d9cc?auto=format&fit=crop&q=60&w=600",
+  "coverImage": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&q=80&w=1200",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [
+    "Home Chef",
+    "Food Photographer"
+  ],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.639Z"
+  }
+},
+{
+  "_id": "7405ef78-7b70-4eba-8842-c567e5f8bb2e",
+  "name": "Jonathan Reid",
+  "email": "fernandezricardo@yahoo.com",
+  "password": "%tZ6_Ib8td",
+  "avatar": "https://images.unsplash.com/photo-1718209881007-c0ecdfc00f9d?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGJ1c2luZXNzJTIwbWFufGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.639Z"
+  }
+},
+{
+  "_id": "f49fafd5-29ae-43e6-b34e-3de255608f39",
+  "name": "Anne Jones",
+  "email": "marybrown@yahoo.com",
+  "password": "vX%3sxFs1E",
+  "avatar": "https://images.unsplash.com/photo-1589525231707-f2de2428f59c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YXNpYW4lMjB3b21hbnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.639Z"
+  }
+},
+{
+  "_id": "81c87cfd-7f10-4c24-8ae0-94cc55c266e6",
+  "name": "Richard Walsh",
+  "email": "clarencelane@yahoo.com",
+  "password": "qiX!v8WbtE",
+  "avatar": "https://images.unsplash.com/photo-1584537229287-2ef4164d662e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c3BvcnQlMjBtYW58ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.639Z"
+  }
+},
+{
+  "_id": "05a7c87a-b0b9-424a-98d5-51ab1751a499",
+  "name": "Adam Drake",
+  "email": "wagnerrichard@hotmail.com",
+  "password": "60U1XioH(5",
+  "avatar": "https://images.unsplash.com/photo-1583394293214-28ded15ee548?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Y2hlZnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.639Z"
+  }
+},
+{
+  "_id": "7a501b7d-6812-48fd-bf44-2a8fefc6090e",
+  "name": "Michael Rose",
+  "email": "mhess@davidson.info",
+  "password": "CkZDfhzD!4",
+  "avatar": "https://images.unsplash.com/photo-1577219492769-b63a779fac28?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGNoZWZ8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  }
+},
+{
+  "_id": "44880260-0cee-4370-8899-457dd40bafff",
+  "name": "Jeffrey Colon",
+  "email": "johnlewis@hotmail.com",
+  "password": "kMpS62Tp&!",
+  "avatar": "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y2hlZnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  }
+},
+{
+  "_id": "2ddfd73f-0f93-423f-8fa0-8e2e226b10a6",
+  "name": "Alex Henderson",
+  "email": "kathrynanderson@may-cain.com",
+  "password": "^IS9+BTn_u",
+  "avatar": "https://images.unsplash.com/photo-1581349485608-9469926a8e5e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Y2hlZnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  }
+},
+{
+  "_id": "d2074b9f-9874-48fb-bcb9-fe0b4b151f82",
+  "name": "Michael Valencia",
+  "email": "laurenmiller@yahoo.com",
+  "password": "+P9N!ExP&G",
+  "avatar": "https://plus.unsplash.com/premium_photo-1667520524170-f7f44b5b0376?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YXNpYW4lMjB3b21hbnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  }
+},
+{
+  "_id": "d0a22c01-efd4-459e-8b11-a5898ee77da8",
+  "name": "Joseph Page",
+  "email": "xkennedy@yahoo.com",
+  "password": "mFaUA*Dh(1",
+  "avatar": "https://images.unsplash.com/photo-1656812206128-5d17e5a2a93f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGh1c2JhbmR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  }
+},
+{
+  "_id": "1bf37477-8fd4-4eb7-849b-b10ad724679c",
+  "name": "Sherry Kennedy",
+  "email": "hmurphy@gmail.com",
+  "password": "_vT6HWIi0Q",
+  "avatar": "https://images.unsplash.com/photo-1517615354272-efc29b707177?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2lmZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600",
+  "numPosts": 14,
+  "numFollowed": 213,
+  "numFollowing": 12,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-31T09:51:31.640Z"
+  }
+},
+{
+  "_id": "415bbaac-599a-4e7d-a99c-3be277da200b",
+  "name": "syndra",
+  "email": "23521581@gm.uit.edu.vn",
+  "password": "$2b$10$vdbIelTLcli6Mdnv9H.EGuuHWDLsDMMF3.4Vb7LPWFD91nYbHEbRi",
+  "avatar": "https://img.freepik.com/free-photo/closeup-scarlet-macaw-from-side-view-scarlet-macaw-closeup-head_488145-3540.jpg?semt=ais_hybrid&w=740&q=80",
+  "coverImage": "",
+  "numPosts": 0,
+  "numFollowed": 0,
+  "numFollowing": 0,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": []
+  },
+  "createdAt": {
+    "$date": "2025-11-03T03:29:57.087Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-04T13:13:52.454Z"
+  },
+  "__v": 0
+},
+{
+  "_id": "c048e029-92bd-4f23-958e-c7e5a4e521bc",
+  "name": "test",
+  "email": "test@gmail.com",
+  "password": "666666",
+  "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=test@gmail.com",
+  "coverImage": "",
+  "numPosts": 0,
+  "numFollowed": 0,
+  "numFollowing": 0,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": []
+  },
+  "createdAt": {
+    "$date": "2025-11-04T10:19:14.902Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-04T10:19:14.902Z"
+  },
+  "__v": 0
+},
+{
+  "_id": "422d9508-aea1-4cfa-bb72-6b564f1a25ad",
+  "name": "anvu",
+  "email": "anvu@gmail.com",
+  "password": "666666",
+  "avatar": "https://labelle.vn/wp-content/uploads/2025/06/Anh-Avatar-Dep-Cho-Con-Gai-8.jpg",
+  "coverImage": "",
+  "numPosts": 0,
+  "numFollowed": 0,
+  "numFollowing": 0,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": []
+  },
+  "createdAt": {
+    "$date": "2025-11-06T07:50:50.799Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-06T07:50:50.799Z"
+  },
+  "__v": 0
+},
+{
+  "_id": "a230e65c-0ccb-4bfd-844c-5e102866cce3",
+  "name": "avv",
+  "email": "av@gmail.com",
+  "password": "555555",
+  "avatar": "https://www.aboutdaedo.com/wp-content/uploads/2024/01/8-TOKIO-2020-by-Paco-Lozano.jpg",
+  "coverImage": "",
+  "numPosts": 0,
+  "numFollowed": 0,
+  "numFollowing": 0,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": []
+  },
+  "createdAt": {
+    "$date": "2025-11-06T11:27:00.077Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-06T11:27:00.077Z"
+  },
+  "__v": 0
+},
+{
+  "_id": "abba8830-5184-4e78-b2ca-1837b04183d7",
+  "name": "nvu",
+  "email": "nvu@gmail.com",
+  "password": "444444",
+  "avatar": "https://cdn-icons-png.flaticon.com/512/1077/1077012.png",
+  "coverImage": "",
+  "numPosts": 0,
+  "numFollowed": 0,
+  "numFollowing": 0,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": []
+  },
+  "createdAt": {
+    "$date": "2025-11-06T12:30:12.867Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-06T12:30:12.867Z"
+  },
+  "__v": 0
+},
+{
+  "_id": "a21dbfce-3d53-46a6-8b8b-c1009f8930ef",
+  "name": "vvv",
+  "email": "vvv@gmail.com",
+  "password": "333333",
+  "avatar": "https://cdn-icons-png.flaticon.com/512/1077/1077012.png",
+  "coverImage": "",
+  "numPosts": 0,
+  "numFollowed": 0,
+  "numFollowing": 0,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": []
+  },
+  "createdAt": {
+    "$date": "2025-11-06T12:34:08.249Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-06T12:34:08.249Z"
+  },
+  "__v": 0
+},
+{
+  "_id": "0f8bbe81-c4dd-449c-9b4d-ec54fe0ffdec",
+  "name": "vvvv",
+  "email": "vvvv@gmail.com",
+  "password": "111111",
+  "avatar": "https://cdn-icons-png.flaticon.com/512/1077/1077012.png",
+  "coverImage": "",
+  "numPosts": 0,
+  "numFollowed": 0,
+  "numFollowing": 0,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": []
+  },
+  "createdAt": {
+    "$date": "2025-11-06T12:39:52.832Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-06T12:39:52.832Z"
+  },
+  "__v": 0
+},
+{
+  "_id": "36b7f4f6-76a6-411b-8d19-342b6fd8c9b0",
+  "name": "avav",
+  "email": "avav@gmail.com",
+  "password": "121212",
+  "avatar": "https://cdn-icons-png.flaticon.com/512/1077/1077012.png",
+  "coverImage": "",
+  "numPosts": 0,
+  "numFollowed": 0,
+  "numFollowing": 0,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": []
+  },
+  "createdAt": {
+    "$date": "2025-11-06T12:58:34.875Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-06T12:58:34.875Z"
+  },
+  "__v": 0
+},
+{
+  "_id": "39405dd8-6032-4dc4-8954-de15b0f13e80",
+  "name": "adad",
+  "email": "adad@gmail.com",
+  "password": "444444",
+  "avatar": "https://i.pravatar.cc/150?img=3",
+  "coverImage": "",
+  "numPosts": 0,
+  "numFollowed": 0,
+  "numFollowing": 0,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": []
+  },
+  "createdAt": {
+    "$date": "2025-11-07T07:43:08.335Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-07T07:43:08.335Z"
+  },
+  "__v": 0
+},
+{
+  "_id": "d77fe4b3-c2da-4aaa-97d5-098a5c9f3d34",
+  "name": "nguyen duc tho",
+  "email": "Thodeptrai11111@gmail.com",
+  "password": "Thodeptrai1",
+  "avatar": "none",
+  "coverImage": "",
+  "numPosts": 0,
+  "numFollowed": 0,
+  "numFollowing": 0,
+  "tags": [],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": []
+  },
+  "createdAt": {
+    "$date": "2025-11-08T06:58:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-08T06:58:44.636Z"
+  },
+  "__v": 0
+},
+{
+  "_id": "b33e8a56-e302-4444-983d-5e0ce2dd707e",
+  "name": "anvu",
+  "email": "anvu5437@gmail.com",
+  "password": "$2b$10$xAfkMhp7D/qEgPNHuqvupeZ1v0dspYP2TYaQlNc3yodgPG8yt60F.",
+  "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=anvu5437@gmail.com",
+  "coverImage": "",
+  "numPosts": 0,
+  "numFollowed": 0,
+  "numFollowing": 0,
+  "tags": [
+    "Food Reviewer"
+  ],
+  "link": [],
+  "preference": {
+    "allergy": [],
+    "illness": [],
+    "diet": [
+      "Bình thường"
+    ]
+  },
+  "createdAt": {
+    "$date": "2025-11-08T10:13:47.797Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-11T07:17:57.671Z"
+  },
+  "__v": 0
+}]
