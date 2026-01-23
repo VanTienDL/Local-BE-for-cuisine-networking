@@ -28,6 +28,8 @@ Dự án tập trung xây dựng hệ thống backend theo hướng **module hó
 ---
 
 ## 📁 Cấu trúc thư mục chính
+<img width="1923" height="1893" alt="Biểu đồ không có tiêu đề drawio (3)" src="https://github.com/user-attachments/assets/7a99ade5-2ad7-4230-a90c-f9143ec0a4cb" />
+
 - BackEnd_auth/ # Xác thực & phân quyền
 - BackEnd_user/ # Quản lý người dùng
 - BackEnd_post/ # Bài đăng / nội dung
